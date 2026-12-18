@@ -10,7 +10,7 @@
 
 Full Stack Engineer with 4+ years of experience building scalable, cloud-native web applications and AI-powered features for startups and businesses, from idea to production.
 
-I work with **Next.js, React, Node.js, PostgreSQL and GraphQL**, build serverless backends on **AWS** (Lambda, API Gateway, DynamoDB, EventBridge, S3), and integrate **OpenAI and Claude APIs** into real products.
+I work with **Next.js, React, Node.js, PostgreSQL and GraphQL**, build serverless backends on **AWS** (Lambda, API Gateway, DynamoDB, EventBridge, S3), and integrate **OpenAI and Claude APIs** into real products. I also contribute to open source, with merged pull requests in [modjolt/modjolt](https://github.com/modjolt/modjolt).
 
 ### What I can help you with
 - 🌐 Web apps, SaaS products and business websites (Next.js + Node.js)
@@ -89,6 +89,21 @@ Add this card once the repo is public and has a good README:
 Multi-tenant SaaS on AWS with single-table DynamoDB design, Cognito, Lambda Authorizer and per-tenant API Gateway usage plans.
 Tech Stack: `AWS CDK v2` `TypeScript` `DynamoDB` `Cognito` `API Gateway`
 -->
+
+---
+
+## 🤝 Open Source Contributions
+
+### [modjolt/modjolt](https://github.com/modjolt/modjolt)
+Contributor · 3 merged pull requests
+
+| PR | What it fixed |
+|---|---|
+| [#25](https://github.com/modjolt/modjolt/pull/25) | Release detection now understands date-and-commit tags (`v2024.10.22-7ca5933`). On IT Tools, `modjolt get` now picks `v2024.10.22-7ca5933` instead of `v2.19.0` from 2022. Covered by tests that build temporary git repositories. |
+| [#29](https://github.com/modjolt/modjolt/pull/29) | Detects pnpm, Yarn and Corepack on Windows without relying on `/bin/sh`. |
+| [#30](https://github.com/modjolt/modjolt/pull/30) | Locates the Git for Windows shell through one shared helper. |
+
+**Focus:** cross-platform reliability (Windows), release and version handling, test coverage.
 
 ---
 
